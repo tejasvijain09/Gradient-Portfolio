@@ -34,7 +34,7 @@ export function About() {
                   </div>
                   <div>
                     <p className="text-[10px] text-muted-foreground uppercase tracking-wide">Location</p>
-                    <p className="text-sm font-semibold text-foreground">Sangrur, Punjab</p>
+                    <p className="text-sm font-semibold text-foreground">Jalandhar, Punjab</p>
                   </div>
                 </div>
 

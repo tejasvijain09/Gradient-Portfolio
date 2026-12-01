@@ -38,22 +38,10 @@ const allProjects = [
     tech: ["GPT-4", "LLM", "Streamlit", "Docker", "Python"],
     liveUrl: "https://art-critique-bot-iubu3ncjq9mar7njrxrcx7.streamlit.app",
     sourceUrl: "https://github.com/tejasvijain09/art-critique-bot"
-  },
-  {
-    id: 4,
-    title: "Intelligent CPU Scheduler System",
-    description: "An intelligent simulation tool to evaluate and compare 4 CPU scheduling algorithms (FCFS, Round Robin, SJF, Priority). Implements performance visualization using Gantt charts and metric plots, analysing waiting time, turnaround time, and CPU utilization across 10–20 processes.",
-    image: "cpu-scheduler.png",
-    imagePosition: "object-top",
-    imageStyle: {},
-    categories: ["Systems", "C++"],
-    tech: ["C++", "Matplotlib", "Algorithm Design"],
-    liveUrl: "https://tejasvijain09.github.io/Intelligent-CPU-Scheduler-Simulator/",
-    sourceUrl: "https://github.com/tejasvijain09/Intelligent-CPU-Scheduler-Simulator"
   }
 ];
 
-const filters = ["All Projects", "Full Stack", "Cloud & DevOps", "Java / Spring Boot", "MERN", "AI/ML", "Systems", "C++"];
+const filters = ["All Projects", "Full Stack", "Cloud & DevOps", "Java / Spring Boot", "MERN", "AI/ML"];
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState("All Projects");
@@ -72,7 +60,7 @@ export function Projects() {
           className="text-center max-w-3xl mx-auto mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold font-display mb-4 text-gradient">Featured Projects</h2>
-          <p className="text-muted-foreground text-lg">A showcase of my work spanning web applications, systems programming, and AI.</p>
+          <p className="text-muted-foreground text-lg">A showcase of my work spanning full-stack web applications, cloud DevOps, and AI.</p>
           <div className="w-20 h-1.5 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full mx-auto mt-4" />
         </motion.div>
 
