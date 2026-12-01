@@ -2,29 +2,50 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const allSkills = [
-  { name: "Java", icon: "☕", progress: 85, category: "Programming" },
-  { name: "C++", icon: "⚙️", progress: 78, category: "Programming" },
-  { name: "JavaScript", icon: "🟨", progress: 88, category: "Programming" },
-  { name: "HTML", icon: "📄", progress: 92, category: "Frontend" },
-  { name: "CSS", icon: "🎨", progress: 85, category: "Frontend" },
-  { name: "React.js", icon: "⚛️", progress: 86, category: "Frontend" },
-  { name: "Spring Boot", icon: "🌱", progress: 78, category: "Backend" },
-  { name: "Node.js", icon: "🟢", progress: 84, category: "Backend" },
-  { name: "Express", icon: "🚀", progress: 82, category: "Backend" },
-  { name: "REST APIs", icon: "🔗", progress: 84, category: "Backend" },
-  { name: "JWT", icon: "🔐", progress: 78, category: "Backend" },
-  { name: "MySQL", icon: "🐬", progress: 82, category: "Database" },
-  { name: "MongoDB", icon: "🍃", progress: 78, category: "Database" },
-  { name: "JDBC", icon: "🔌", progress: 80, category: "Database" },
-  { name: "Hibernate", icon: "🗃️", progress: 70, category: "Database" },
-  { name: "Git", icon: "🔀", progress: 85, category: "Tools" },
-  { name: "GitHub", icon: "🐙", progress: 85, category: "Tools" },
-  { name: "Linux", icon: "🐧", progress: 70, category: "Tools" },
-  { name: "Data Structures & Algorithms", icon: "🧩", progress: 80, category: "Core" },
-  { name: "Problem-Solving", icon: "🧠", progress: 85, category: "Core" },
+  // Cloud & DevOps
+  { name: "AWS", icon: "☁️", progress: 82, category: "Cloud & DevOps" },
+  { name: "Docker", icon: "🐳", progress: 86, category: "Cloud & DevOps" },
+  { name: "Docker Compose", icon: "📦", progress: 84, category: "Cloud & DevOps" },
+  { name: "Kubernetes", icon: "☸️", progress: 80, category: "Cloud & DevOps" },
+  { name: "Docker Swarm", icon: "🐝", progress: 76, category: "Cloud & DevOps" },
+  { name: "Helm", icon: "⎈", progress: 75, category: "Cloud & DevOps" },
+  { name: "Jenkins", icon: "🔧", progress: 80, category: "Cloud & DevOps" },
+  { name: "GitHub Actions", icon: "⚡", progress: 84, category: "Cloud & DevOps" },
+  { name: "Terraform", icon: "🏗️", progress: 78, category: "Cloud & DevOps" },
+  { name: "Ansible", icon: "⚙️", progress: 76, category: "Cloud & DevOps" },
+  { name: "Nginx", icon: "🌐", progress: 80, category: "Cloud & DevOps" },
+  // Monitoring
+  { name: "Prometheus", icon: "🔥", progress: 75, category: "Monitoring" },
+  { name: "Grafana", icon: "📊", progress: 75, category: "Monitoring" },
+  // Languages & Backend
+  { name: "Java", icon: "☕", progress: 86, category: "Languages & Backend" },
+  { name: "JavaScript", icon: "🟨", progress: 88, category: "Languages & Backend" },
+  { name: "Spring Boot", icon: "🌱", progress: 84, category: "Languages & Backend" },
+  { name: "Node.js", icon: "🟢", progress: 84, category: "Languages & Backend" },
+  { name: "Express.js", icon: "🚀", progress: 82, category: "Languages & Backend" },
+  { name: "REST API Development", icon: "🔗", progress: 86, category: "Languages & Backend" },
+  { name: "Authentication (JWT)", icon: "🔐", progress: 82, category: "Languages & Backend" },
+  // Frontend & Databases
+  { name: "React.js", icon: "⚛️", progress: 86, category: "Frontend & Databases" },
+  { name: "PostgreSQL", icon: "🐘", progress: 82, category: "Frontend & Databases" },
+  { name: "MySQL", icon: "🐬", progress: 82, category: "Frontend & Databases" },
+  { name: "MongoDB", icon: "🍃", progress: 80, category: "Frontend & Databases" },
+  // Tools & Domain
+  { name: "Git", icon: "🔀", progress: 86, category: "Tools & Domain" },
+  { name: "GitHub", icon: "🐙", progress: 86, category: "Tools & Domain" },
+  { name: "Linux", icon: "🐧", progress: 78, category: "Tools & Domain" },
+  { name: "Data Structures & Algorithms", icon: "🧩", progress: 82, category: "Tools & Domain" },
+  { name: "Problem-Solving", icon: "🧠", progress: 85, category: "Tools & Domain" },
 ];
 
-const categories = ["All Skills", "Programming", "Frontend", "Backend", "Database", "Tools", "Core"];
+const categories = [
+  "All Skills",
+  "Cloud & DevOps",
+  "Monitoring",
+  "Languages & Backend",
+  "Frontend & Databases",
+  "Tools & Domain",
+];
 
 export function Skills() {
   const [activeFilter, setActiveFilter] = useState("All Skills");

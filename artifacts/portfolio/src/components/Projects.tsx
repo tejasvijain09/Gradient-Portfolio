@@ -5,32 +5,32 @@ import { ExternalLink, Github, Search } from "lucide-react";
 const allProjects = [
   {
     id: 1,
+    title: "VehicleSphere",
+    description: "A cloud-native Vehicle Rental Platform built with Java, Spring Boot, and PostgreSQL to manage vehicle listings, availability tracking, rental bookings, and customer records. Containerized via Docker & Docker Compose, automated with Jenkins & GitHub Actions, provisioned using Terraform & Ansible, and deployed on AWS with Kubernetes, Helm, Nginx, Prometheus, and Grafana.",
+    image: "car-rental-system.jpg",
+    imagePosition: "object-center",
+    imageStyle: {},
+    categories: ["Full Stack", "Java / Spring Boot", "Cloud & DevOps"],
+    tech: ["Java", "Spring Boot", "PostgreSQL", "AWS", "Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins", "Prometheus", "Grafana"],
+    liveUrl: "#",
+    sourceUrl: "https://github.com/tejasvijain09/vehiclesphere"
+  },
+  {
+    id: 2,
     title: "E-Commerce Web Application",
-    description: "A full-stack MERN e-commerce application built during internship at MyVirtualTeams. Features user authentication with JWT, product listings, shopping cart, and order management. Follows RESTful API architecture with secure client-server communication.",
+    description: "A scalable full-stack MERN e-commerce web application built during my internship at MyVirtualTeams. Features JWT-based user authentication, reliable session management, optimized RESTful APIs, product listings, shopping cart, and MongoDB data storage.",
     image: "forever-ecommerce.png",
     imagePosition: "object-top",
     imageStyle: {},
     categories: ["Full Stack", "MERN"],
-    tech: ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "JWT"],
     liveUrl: "https://foreverbuy.in/",
     sourceUrl: "https://github.com/tejasvijain09/Forever-"
   },
   {
-    id: 2,
-    title: "Intelligent CPU Scheduler System",
-    description: "An intelligent simulation tool to evaluate and compare 4 CPU scheduling algorithms (FCFS, Round Robin, SJF, Priority). Implements performance visualization using Gantt charts and metric plots, analysing waiting time, turnaround time, and CPU utilization across 10–20 processes.",
-    image: "cpu-scheduler.png",
-    imagePosition: "object-top",
-    imageStyle: {},
-    categories: ["Systems", "C++"],
-    tech: ["C++", "Matplotlib", "Algorithm Design"],
-    liveUrl: "https://tejasvijain09.github.io/Intelligent-CPU-Scheduler-Simulator/",
-    sourceUrl: "https://github.com/tejasvijain09/Intelligent-CPU-Scheduler-Simulator"
-  },
-  {
     id: 3,
     title: "Art Critique Bot",
-    description: "An AI-powered system that analyses and critiques digital artworks, generating structured feedback across 3–5 artistic dimensions (composition, colour, style, creativity). Built with GPT-4 and Streamlit UI, deployed via Docker for multi-user cloud access.",
+    description: "An AI-powered system that analyzes and critiques digital artworks, generating structured feedback across 3–5 artistic dimensions (composition, color, style, creativity). Built with GPT-4 and Streamlit UI, deployed via Docker to support multi-user access in a cloud environment.",
     image: "art-critique-bot-v2.png",
     imagePosition: "object-top",
     imageStyle: { filter: "brightness(0.85) contrast(1.1) saturate(1.2)" },
@@ -41,19 +41,19 @@ const allProjects = [
   },
   {
     id: 4,
-    title: "Car Rental System",
-    description: "A backend-driven car rental system for managing vehicle listings, bookings, and customer records. Includes RESTful services, JDBC and MySQL data operations, availability tracking, rental booking, and customer management with a scalable modular design.",
-    image: "car-rental-system.jpg",
-    imagePosition: "object-center",
+    title: "Intelligent CPU Scheduler System",
+    description: "An intelligent simulation tool to evaluate and compare 4 CPU scheduling algorithms (FCFS, Round Robin, SJF, Priority). Implements performance visualization using Gantt charts and metric plots, analysing waiting time, turnaround time, and CPU utilization across 10–20 processes.",
+    image: "cpu-scheduler.png",
+    imagePosition: "object-top",
     imageStyle: {},
-    categories: ["Full Stack", "Java", "Java / Spring Boot"],
-    tech: ["Java", "Spring Boot", "JDBC", "MySQL"],
-    liveUrl: "#",
-    sourceUrl: "https://github.com/tejasvijain09/car-rental-system"
+    categories: ["Systems", "C++"],
+    tech: ["C++", "Matplotlib", "Algorithm Design"],
+    liveUrl: "https://tejasvijain09.github.io/Intelligent-CPU-Scheduler-Simulator/",
+    sourceUrl: "https://github.com/tejasvijain09/Intelligent-CPU-Scheduler-Simulator"
   }
 ];
 
-const filters = ["All Projects", "Full Stack", "MERN", "AI/ML", "Systems", "C++", "Java / Spring Boot"];
+const filters = ["All Projects", "Full Stack", "Cloud & DevOps", "Java / Spring Boot", "MERN", "AI/ML", "Systems", "C++"];
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState("All Projects");

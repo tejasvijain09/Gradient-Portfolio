@@ -34,7 +34,7 @@ export function About() {
                   </div>
                   <div>
                     <p className="text-[10px] text-muted-foreground uppercase tracking-wide">Location</p>
-                    <p className="text-sm font-semibold text-foreground">Punjab, India</p>
+                    <p className="text-sm font-semibold text-foreground">Sangrur, Punjab</p>
                   </div>
                 </div>
 
@@ -117,13 +117,13 @@ export function About() {
                 <h3 className="text-2xl font-bold font-display text-primary">My Journey</h3>
               </div>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                I'm <span className="text-primary font-semibold">Tejasvi Jain</span>, a B.Tech Computer Science student at LPU with hands-on experience in full-stack development through real-world internships and self-driven projects.
+                I'm <span className="text-primary font-semibold">Tejasvi Jain</span>, a B.Tech Computer Science student at LPU with hands-on experience in full-stack development and cloud-native DevOps through industry internships and self-driven projects.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                I chose Full Stack Development because I love owning the entire product — from crafting pixel-perfect UIs to designing robust backend APIs — giving me the ability to bring complete ideas to life independently.
+                I enjoy owning the entire lifecycle of an application — from designing responsive React interfaces and robust Spring Boot / Node.js APIs to containerizing, automating CI/CD pipelines, and deploying scalable infrastructure on AWS with Kubernetes, Terraform, and Ansible.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                My goal is to grow as a software engineer who builds scalable, impactful web applications, and eventually contribute to products that solve real-world problems at scale.
+                My goal is to grow as a software and cloud engineer who builds resilient, observable, and impactful applications that solve real-world problems at scale.
               </p>
             </div>
 

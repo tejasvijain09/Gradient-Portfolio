@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Download, Mail, Phone, Linkedin, Github } from "lucide-react";
 
-const tabs = ["Education", "Training", "Projects", "Certificates", "Achievements"];
+const tabs = ["Education", "Internship", "Projects", "Certificates", "Achievements"];
 
 const educationData = [
   {
@@ -10,63 +10,66 @@ const educationData = [
     location: "Phagwara, Punjab",
     degree: "Bachelor of Technology — Computer Science and Engineering",
     duration: "Aug '23 – Present",
-    score: "CGPA: 8.55",
+    score: "CGPA: 8.45",
   },
   {
-    institution: "DM Public Senior Secondary School",
+    institution: "D.M. Public Senior Secondary School",
     location: "Bathinda, Punjab",
-    degree: "Intermediate",
+    degree: "12th (Intermediate)",
     duration: "Apr '22 – May '23",
     score: "Percentage: 63.6%",
   },
   {
     institution: "KV SLIET Longowal",
     location: "Sangrur, Punjab",
-    degree: "Matriculation",
+    degree: "10th (Matriculation)",
     duration: "Apr '20 – May '21",
     score: "Percentage: 94%",
   },
 ];
 
-const trainingData = [
+const internshipData = [
   {
     category: "INTERNSHIP",
-    title: "E-Commerce Web Application using MERN Stack",
+    title: "Full-Stack Developer Intern — E-Commerce Web Application",
     org: "MyVirtualTeams (IT Services Company)",
-    duration: "Jun '23 – Jul '25",
+    duration: "Jun '25 – Jul '25",
     points: [
-      "Acquired comprehensive understanding of full-stack development by mastering the MERN stack and applying end-to-end concepts in a real-world e-commerce project.",
-      "Strengthened API integration and authentication expertise by learning RESTful architecture, JWT-based security, and secure client-server communication.",
-      "Enhanced problem-solving and debugging capabilities by analysing deployment errors, optimizing code structure, and implementing clean coding practices.",
+      "Contributed to the development of a scalable e-commerce web application, improving overall system functionality and user experience.",
+      "Implemented backend services using Node.js and Express, enabling efficient handling of client requests and seamless database communication.",
+      "Designed and integrated user authentication mechanisms, ensuring secure data access and reliable session management.",
+      "Developed and optimized RESTful APIs for data operations such as creation, retrieval, and updates, improving application performance and responsiveness.",
+      "Managed data storage using MongoDB, ensuring efficient data handling and structured database interactions.",
     ],
-    tech: "MongoDB, Express, React, Node.js, JWT",
+    tech: "MERN Stack, Node.js, Express.js, MongoDB, REST APIs, JWT",
   },
 ];
 
 const projectsData = [
   {
     category: "PROJECT",
-    title: "Car Rental System",
-    org: "Java, Spring Boot, JDBC, MySQL",
-    duration: "Nov '25",
+    title: "VehicleSphere",
+    org: "Cloud-Native Vehicle Rental Platform",
+    duration: "Nov '26",
     points: [
-      "Developed a backend-driven Car Rental System to manage vehicle listings, bookings, and customer records, improving overall system efficiency.",
-      "Built RESTful services using Spring Boot for user requests and business logic processing.",
-      "Implemented database operations using JDBC and MySQL for efficient data storage, retrieval, and transaction management.",
-      "Designed car availability tracking, rental booking, and customer management features with scalable, maintainable OOP-based structure.",
+      "Developed a cloud-native Vehicle Rental Platform using Java, Spring Boot, and PostgreSQL to manage vehicle listings, availability tracking, rental bookings, and customer records, improving overall system usability.",
+      "Built RESTful services using Spring Boot, enabling structured handling of user requests and rental business logic processing.",
+      "Implemented PostgreSQL database operations for data storage, retrieval, booking-related updates, and transaction management; applied OOP principles and modular design for scalability, maintainability, and clean code structure.",
+      "Containerized the application using Docker and Docker Compose and built automated build and deployment workflows using Jenkins and GitHub Actions.",
+      "Used Terraform and Ansible for infrastructure provisioning and configuration automation; worked with Kubernetes, Docker Swarm, Helm, and Nginx, deployed on AWS, and gained basic practical experience with Prometheus and Grafana for monitoring.",
     ],
-    tech: "Java, Spring Boot, JDBC, MySQL",
-    sourceUrl: "https://github.com/tejasvijain09/car-rental-system",
+    tech: "Java, Spring Boot, PostgreSQL, AWS, Docker, Docker Compose, Jenkins, GitHub Actions, Kubernetes, Docker Swarm, Helm, Terraform, Ansible, Nginx, Prometheus, Grafana",
+    sourceUrl: "https://github.com/tejasvijain09/vehiclesphere",
   },
   {
     category: "PROJECT",
     title: "Art Critique Bot",
-    org: "GPT-4, LLM, Streamlit, Docker",
+    org: "AI-Powered Digital Artwork Critique System",
     duration: "Oct '24",
     points: [
-      "Designed an AI-powered system to analyse and critique digital artworks, generating structured feedback across 3–5 artistic dimensions (composition, colour, style, creativity).",
-      "Built the application using GPT-4 with Streamlit UI, and deployed via Docker to support multi-user access in a cloud environment.",
-      "Enabled automated critique generation for multiple artwork styles, reducing manual review effort and improving feedback consistency by standardizing output format.",
+      "Designed an AI-powered system to analyze and critique digital artworks, generating structured feedback across 3–5 artistic dimensions (composition, color, style, creativity).",
+      "Built the application using GPT-4 with Streamlit UI and deployed via Docker to support multi-user access in a cloud environment.",
+      "Enabled automatic critique generation for multiple artwork styles, reducing manual review effort and improving feedback consistency by standardizing output format.",
     ],
     tech: "GPT-4, LLM, Streamlit, Docker",
     sourceUrl: "https://github.com/tejasvijain09/art-critique-bot",
@@ -76,8 +79,6 @@ const projectsData = [
 const certificatesData = [
   { title: "ChatGPT, Generative AI & LLM", platform: "Infosys Springboard", date: "Aug '25" },
   { title: "GitHub Mastery", platform: "GeeksForGeeks", date: "Jun '25" },
-  { title: "Hardware and Operating Systems", platform: "Coursera IBM", date: "Aug '24" },
-  { title: "Entrepreneurship Learning Pathway", platform: "LinkedIn Learning", date: "Oct '23" },
 ];
 
 const achievementsData = [
@@ -167,16 +168,16 @@ export function Resume() {
           className="flex flex-wrap justify-center gap-3 mb-10"
         >
           {[
-            { icon: <Mail size={14} />, label: "jain_tejasvi@icloud.com" },
-            { icon: <Phone size={14} />, label: "+91 - 9815408330" },
-            { icon: <Linkedin size={14} />, label: "LinkedIn", href: "https://linkedin.com/in/tejasvi-2005y/" },
-            { icon: <Github size={14} />, label: "GitHub", href: "https://github.com/tejasvijain09" },
+            { icon: <Mail size={14} />, label: "jain_tejasvi@icloud.com", href: "mailto:jain_tejasvi@icloud.com" },
+            { icon: <Phone size={14} />, label: "+91 9815408330", href: "tel:+919815408330" },
+            { icon: <Linkedin size={14} />, label: "LinkedIn", href: "https://linkedin.com/in/tejasvi-2005y", external: true },
+            { icon: <Github size={14} />, label: "GitHub", href: "https://github.com/tejasvijain09", external: true },
           ].map((item) => (
             <a
               key={item.label}
-              href={item.href ?? "#"}
-              target={item.href ? "_blank" : undefined}
-              rel="noreferrer"
+              href={item.href}
+              target={item.external ? "_blank" : undefined}
+              rel={item.external ? "noreferrer" : undefined}
               className="flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-muted-foreground hover:text-primary hover:border-primary/30 transition-colors"
             >
               <span className="text-primary">{item.icon}</span>
@@ -231,8 +232,8 @@ export function Resume() {
               </motion.div>
             ))}
 
-            {/* Training */}
-            {activeTab === "Training" && trainingData.map((item, i) => (
+            {/* Internship */}
+            {activeTab === "Internship" && internshipData.map((item, i) => (
               <CardEntry key={i} {...item} />
             ))}
 

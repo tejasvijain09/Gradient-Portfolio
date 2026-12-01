@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Mail } from "lucide-react";
 
 export function Hero() {
-  const skills = ["Java", "React", "JavaScript", "Node.js", "MySQL"];
+  const skills = ["Java", "Spring Boot", "React.js", "Node.js", "AWS", "Docker", "Kubernetes"];
 
   return (
     <section id="home" className="min-h-screen flex items-center pt-20 relative overflow-hidden">
@@ -24,7 +24,7 @@ export function Hero() {
             <span className="text-gradient">Tejasvi Jain</span>
           </h1>
           <h2 className="text-2xl md:text-3xl text-muted-foreground font-medium mb-6 flex items-center gap-2">
-            Full Stack Developer
+            Full Stack &amp; Cloud DevOps Developer
             <motion.span
               animate={{ opacity: [1, 0] }}
               transition={{ repeat: Infinity, duration: 0.8 }}
